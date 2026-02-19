@@ -1,0 +1,23 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.9
+python-dotenv==1.0.1
+
+# PDF & Document Extraction
+# Note: pymupdf 1.27.1+ required for Python 3.13 support
+pymupdf>=1.25.0
+python-docx==1.1.2
+
+# Chunking
+langchain-text-splitters==0.3.0
+
+# Embeddings & LLM
+openai==1.51.0
+
+# Vector Database
+# Note: chromadb 1.5.0+ required for Python 3.13 support
+chromadb>=0.6.0
+
+# Utilities
+pydantic==2.9.2
+aiofiles==24.1.0

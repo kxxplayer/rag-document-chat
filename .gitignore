@@ -1,0 +1,33 @@
+# === Backend ===
+backend/.env
+backend/chroma_db/
+backend/uploads/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+
+# === Frontend (when we build it) ===
+frontend/node_modules/
+frontend/.env
+frontend/dist/
+frontend/.next/
+
+# === Python ===
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# === OS ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
